@@ -5,22 +5,26 @@
 <meta name="theme-color" content="#f1f0ed">
 <title>С Новым годом, папа!</title>
 <style>
-:root{--bg:#f1f0ed;--paper:#fff;--ink:#252a29;--muted:#737b77;--accent:#a94e43;--line:#deded9}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,sans-serif}
-main{width:min(680px,calc(100% - 32px));margin:auto}
-header{text-align:center;padding:76px 12px 48px}
-h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(38px,9vw,62px);line-height:1.08;margin:0 0 12px}
-header p{margin:0;color:var(--muted);font-size:15px}
-h2{font-family:Georgia,serif;font-weight:400;text-align:center;font-size:clamp(27px,6vw,38px);margin:0 0 30px}
+:root{--bg:#142a26;--paper:#f7f4e9;--ink:#263b34;--muted:#b9c9bd;--accent:#a64e3e;--line:#d9d4c3;--gold:#c8aa69}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#315248 0%,transparent 58%),linear-gradient(180deg,#19352e,#10241f 65%,#0d1d1a);background-attachment:fixed;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.58;background-image:radial-gradient(2px 2px at 18% 22%,#f6efd9 98%,transparent),radial-gradient(1.5px 1.5px at 78% 12%,#f6efd9 98%,transparent),radial-gradient(2px 2px at 63% 46%,#f6efd9 98%,transparent),radial-gradient(1.5px 1.5px at 30% 72%,#f6efd9 98%,transparent);background-size:210px 230px;animation:snow 20s linear infinite}
+@keyframes snow{to{background-position:0 230px}}
+main{position:relative;z-index:1;width:min(680px,calc(100% - 32px));margin:auto}
+header{text-align:center;padding:76px 12px 48px;position:relative}
+header:before{content:"✦  ❄  ✦";display:block;color:var(--gold);letter-spacing:14px;font-size:17px;margin-bottom:24px}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(38px,9vw,62px);line-height:1.08;margin:0 0 12px;color:#f4edda}
+header p{margin:0;color:#c6d1c6;font-size:15px;letter-spacing:.08em}
+h2{font-family:Georgia,serif;font-weight:400;text-align:center;font-size:clamp(27px,6vw,38px);margin:0 0 30px;color:#e5d3a6}
 .reasons{display:grid;gap:26px;padding-bottom:58px}
-.reason{background:var(--paper);border:1px solid var(--line);border-radius:5px;overflow:hidden}
-.photo{height:clamp(220px,65vw,390px);background:#d9ddda;position:relative}
+.reason{background:var(--paper);border:1px solid rgba(213,190,133,.6);border-radius:7px;overflow:hidden;box-shadow:0 14px 32px rgba(0,0,0,.2)}
+.photo{height:clamp(220px,65vw,390px);background:linear-gradient(135deg,#314a40,#687568);position:relative}
 .photo img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1}
-.photo.empty:after{content:"";position:absolute;inset:0;display:grid;place-items:center;color:#77817b;font-size:12px;letter-spacing:.14em}
-.caption{padding:17px 19px 20px}
-.caption h3{font:400 23px Georgia,serif;margin:0 0 7px}
+.photo:after{content:"";position:absolute;inset:9px;border:1px solid rgba(237,221,179,.45);pointer-events:none;z-index:2}
+.photo.empty:after{content:"ФОТО";position:absolute;inset:0;display:grid;place-items:center;color:#d9d0b6;font-size:12px;letter-spacing:.2em;border:0}
+.caption{padding:18px 20px 21px}
+.caption h3{font:400 23px Georgia,serif;margin:0 0 7px;color:#294239}
 .caption p{font-size:15px;line-height:1.45;color:var(--accent);margin:0}
-footer{text-align:center;padding:10px 0 55px;color:var(--muted);font:italic 18px Georgia,serif}
+footer{text-align:center;padding:10px 0 55px;color:#d4bd86;font:italic 18px Georgia,serif}
 @media(min-width:700px){header{padding-top:90px}.reasons{gap:30px}}
 </style>
 </head>
